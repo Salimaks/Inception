@@ -60,7 +60,7 @@ WP_USER_EMAIL=user42@student.42.fr
 ### Run
 
 ```bash
-make
+make up
 ```
 
 ### Stop
